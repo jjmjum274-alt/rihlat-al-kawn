@@ -6,22 +6,22 @@ type MassPath = "sun" | "massive";
 interface StarStage { title: string; english: string; fact: string; visual: string }
 
 const beginning: StarStage[] = [
-  { title: "السديم", english: "Nebula", fact: "سحابة من الغاز والغبار تبدأ بالانهيار بفعل الجاذبية.", visual: "nebula" },
-  { title: "النجم الأولي", english: "Protostar", fact: "يرتفع ضغط المركز وحرارته مع استمرار التقلص.", visual: "protostar" },
-  { title: "النسق الأساسي", english: "Main Sequence", fact: "اندماج الهيدروجين إلى هيليوم يحافظ على توازن النجم.", visual: "main" },
+  { title: "السديم", english: "Nebula", fact: "السديم سحابة هائلة من الغاز، أغلبه هيدروجين، والغبار الكوني. هو مهد النجوم، إذ تنهار أجزاؤه الكثيفة بفعل جاذبيتها فتولد نجوم جديدة.", visual: "nebula" },
+  { title: "النجم الأولي", english: "Protostar", fact: "النجم الأولي كتلة غازية تتقلص بفعل الجاذبية فتسخن وترتفع حرارتها وضغطها، ولم يبدأ بعد اندماج الهيدروجين في مركزها.", visual: "protostar" },
+  { title: "النسق الأساسي", english: "Main Sequence", fact: "أطول مراحل حياة النجم، يندمج فيها الهيدروجين إلى هيليوم في المركز، ويتوازن ضغط الإشعاع إلى الخارج مع الجاذبية إلى الداخل. الشمس في منتصف هذه المرحلة.", visual: "main" },
 ];
 
 const endings: Record<MassPath, StarStage[]> = {
   sun: [
-    { title: "العملاق الأحمر", english: "Red Giant", fact: "يتمدد الغلاف الخارجي ويبرد بعد نفاد هيدروجين المركز.", visual: "red-giant" },
-    { title: "السديم الكوكبي", english: "Planetary Nebula", fact: "يندثر الغلاف الخارجي تاركًا قشرة غازية مضيئة.", visual: "planetary" },
-    { title: "القزم الأبيض", english: "White Dwarf", fact: "نواة ساخنة كثيفة تبرد ببطء عبر زمن طويل.", visual: "white-dwarf" },
+    { title: "العملاق الأحمر", english: "Red Giant", fact: "حين ينفد هيدروجين المركز يتمدد الغلاف الخارجي ويبرد، فيصير النجم أكبر حجمًا بكثير وأحمر اللون، ويشتعل الهيدروجين في طبقة حول النواة.", visual: "red-giant" },
+    { title: "السديم الكوكبي", english: "Planetary Nebula", fact: "غلاف غازي مضيء يقذفه نجم متوسط الكتلة في نهاية حياته. سُمّي كوكبيًا لشكله المستدير في المناظير القديمة، ولا علاقة له بالكواكب.", visual: "planetary" },
+    { title: "القزم الأبيض", english: "White Dwarf", fact: "نواة النجم المتبقية بعد انتهاء الاندماج، بحجم يقارب الأرض وكتلة قد تصل إلى كتلة الشمس، وتبرد ببطء على مدى مليارات السنين.", visual: "white-dwarf" },
   ],
   massive: [
-    { title: "العملاق الأحمر الأعظم", english: "Red Supergiant", fact: "نجم هائل يصنع عناصر أثقل في طبقاته الداخلية.", visual: "red-giant" },
-    { title: "المستعر الأعظم", english: "Supernova", fact: "ينهار المركز ويندفع الغلاف الخارجي في انفجار هائل.", visual: "supernova" },
-    { title: "النجم النيوتروني", english: "Neutron Star", fact: "نواة فائقة الكثافة قد نراها منبضًا كمنارة كونية.", visual: "neutron" },
-    { title: "الثقب الأسود", english: "Black Hole", fact: "إذا كانت الكتلة المتبقية كبيرة يستمر الانهيار الثقالي.", visual: "black-hole" },
+    { title: "العملاق الأحمر الأعظم", english: "Red Supergiant", fact: "نجم هائل الكتلة ينتفخ في آخر حياته، ويصنع في داخله عناصر أثقل مثل الكربون والأكسجين وصولًا إلى الحديد.", visual: "red-giant" },
+    { title: "المستعر الأعظم", english: "Supernova", fact: "انفجار هائل يحدث حين ينهار قلب النجم الضخم بعد توقف الاندماج، فتُقذف طبقاته الخارجية ويلمع لفترة قصيرة بقدر مجرة كاملة.", visual: "supernova" },
+    { title: "النجم النيوتروني", english: "Neutron Star", fact: "بقايا شديدة الكثافة بقطر نحو 20 كيلومترًا، أغلبها نيوترونات. إذا دار بسرعة وأطلق حزم إشعاع منتظمة سُمّي نجمًا نابضًا (بولسار).", visual: "neutron" },
+    { title: "الثقب الأسود", english: "Black Hole", fact: "منطقة جاذبيتها قوية جدًا فلا يفلت منها شيء، حتى الضوء، بعد أفق الحدث. يتكون من انهيار نجم فائق الكتلة، ونرى أثره في المادة المحيطة به.", visual: "black-hole" },
   ],
 };
 
@@ -66,7 +66,7 @@ export function StellarLifecycleScene({ playing, resetKey, showLabels }: ScenePr
         <div className="stage-caption" key={current.title}>
           <span className="slide-kicker">{current.english}</span>
           <h3 className="slide-subtitle">{current.title}</h3>
-          <p className="slide-body">{current.fact}</p>
+          <p className="slide-body definition-text">{current.fact}</p>
         </div>
       )}
       <div className="lifecycle-track" aria-label="مراحل تطور النجم">

@@ -8,9 +8,9 @@ import irregularAsset from "../../assets/irregular-galaxy.webp.asset.json";
 import type { SceneProps } from "./types";
 
 const galaxyTypes = [
-  { id: "spiral", title: "المجرة الحلزونية", english: "Spiral Galaxy", image: spiralAsset.url, fact: "أذرع حلزونية وقرص غني بالغاز والنجوم الفتية." },
-  { id: "elliptical", title: "المجرة الإهليلجية", english: "Elliptical Galaxy", image: ellipticalAsset.url, fact: "توزع نجمي بيضاوي أملس، وغالبًا نجوم أقدم وغاز أقل." },
-  { id: "irregular", title: "المجرة غير المنتظمة", english: "Irregular Galaxy", image: irregularAsset.url, fact: "لا تمتلك شكلًا متماثلًا، وتنشط فيها بؤر لتكون النجوم." },
+  { id: "spiral", title: "المجرة الحلزونية", english: "Spiral Galaxy", image: spiralAsset.url, fact: "قرص دوّار من النجوم والغاز والغبار له أذرع حلزونية ونواة منتفخة، وتتكوّن فيها نجوم جديدة باستمرار. درب التبانة والمرأة المسلسلة من هذا النوع." },
+  { id: "elliptical", title: "المجرة الإهليلجية", english: "Elliptical Galaxy", image: ellipticalAsset.url, fact: "كتلة بيضاوية ملساء من نجوم قديمة في الغالب، قليلة الغاز والغبار، ولذلك يقل فيها تكوّن النجوم الجديدة." },
+  { id: "irregular", title: "المجرة غير المنتظمة", english: "Irregular Galaxy", image: irregularAsset.url, fact: "مجرة بلا شكل محدد، غالبًا أصغر حجمًا وغنية بالغاز، وتنشط فيها مناطق تكوّن النجوم. من أمثلتها سحابتا ماجلان." },
 ];
 
 function GalaxyPlane({ image, playing, onReady }: { image: string; playing: boolean; onReady: () => void }) {
@@ -51,7 +51,7 @@ export function GalaxyScene({ playing, resetKey, showLabels }: SceneProps) {
         <div className="viewer-hint slide-chrome">اسحب للتدوير • عجلة الفأرة للتقريب</div>
       </div>
       <div className="definition-card"><span className="slide-kicker">ما هي المجرة؟</span><p>المجرة تجمع هائل من النجوم والغاز والغبار والمادة المظلمة، تربطها معًا الجاذبية. ويضم الكون عددًا هائلًا من المجرات.</p></div>
-      {showLabels && <div className="galaxy-copy" key={current.id}><span className="slide-kicker">{current.english}</span><h3 className="slide-subtitle">{current.title}</h3><p className="slide-body">{current.fact}</p></div>}
+      {showLabels && <div className="galaxy-copy" key={current.id}><span className="slide-kicker">{current.english}</span><h3 className="slide-subtitle">{current.title}</h3><p className="slide-body definition-text">{current.fact}</p></div>}
       <div className="galaxy-selector" aria-label="اختيار نوع المجرة">
         {galaxyTypes.map((type, index) => <button key={type.id} className={selected === index ? "is-active" : ""} onClick={() => { setSelected(index); setReady(false); }}><img src={type.image} alt="" /><span className="slide-chrome">{type.title}</span></button>)}
       </div>

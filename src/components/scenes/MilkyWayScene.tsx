@@ -24,8 +24,13 @@ export function MilkyWayScene({ playing, resetKey, showLabels }: SceneProps) {
       <div className="milky-copy">
         <span className="slide-kicker">مجرة حلزونية ضخمة</span>
         <h3 className="slide-subtitle">بيتنا في الكون</h3>
-        <p className="slide-body">درب التبانة هي المجرة التي يقع فيها نظامنا الشمسي، وتضم مئات المليارات من النجوم. تقع شمسنا داخل قرصها على بعد نحو 26 ألف سنة ضوئية من المركز.</p>
+        <p className="slide-body definition-text">درب التبانة مجرة حلزونية ذات شريط يقع فيها نظامنا الشمسي، وتضم مئات المليارات من النجوم. يبلغ قطر قرصها نحو 100 ألف سنة ضوئية، وتقع شمسنا على بعد نحو 26 ألف سنة ضوئية من مركزها.</p>
         <div className="perspective-control"><button className={view === "top" ? "is-active" : ""} onClick={() => setView("top")}>من الأعلى</button><button className={view === "side" ? "is-active" : ""} onClick={() => setView("side")}>من الجانب</button></div>
+        <ul className="parts-list">
+          <li><b>الهالة المجرية:</b> منطقة شبه كروية تحيط بالمجرة، فيها نجوم قديمة وعناقيد كروية ومادة مظلمة.</li>
+          <li><b>القرص المجري:</b> المستوى المسطح الدوّار الذي تقع فيه الأذرع وأغلب النجوم والغاز.</li>
+          <li><b>الانتفاخ المركزي:</b> منطقة كثيفة بالنجوم في المركز، وفي قلبها ثقب أسود هائل الكتلة.</li>
+        </ul>
         <div className="milky-facts"><div><strong>100,000</strong><span>سنة ضوئية لقطر المجرة تقريبًا</span></div><div><strong>26,000</strong><span>سنة ضوئية بين الشمس والمركز</span></div></div>
       </div>
     </div>

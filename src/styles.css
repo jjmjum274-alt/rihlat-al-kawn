@@ -426,14 +426,28 @@ button:disabled { opacity: .28; cursor: not-allowed; }
 }
 
 /* ===== بطاقات التعريف + إبطاء الحركة (أضِف هذا في آخر الملف) ===== */
-.definition-card { position: absolute; z-index: 5; right: 72px; width: 570px; padding: 22px 28px; border: 1px solid var(--border); border-right: 4px solid var(--primary); border-radius: 18px; background: color-mix(in oklab, var(--card) 82%, transparent); }
+.scene .definition-text { margin: 14px 0 0; font-size: 24px; line-height: 1.75; color: var(--foreground); }
+.definition-card { position: absolute; z-index: 5; right: 72px; width: 580px; padding: 20px 28px; border: 1px solid var(--border); border-right: 4px solid var(--primary); border-radius: 18px; background: color-mix(in oklab, var(--card) 82%, transparent); }
 .definition-card .slide-kicker { display: block; }
-.definition-card p { margin: 10px 0 0; font-size: 24px; line-height: 1.7; color: var(--foreground); }
-.lifecycle-scene .definition-card { top: 320px; }
-.galaxy-scene .definition-card { top: 330px; }
-.remnant-display .definition-card { right: 0; top: 530px; width: 600px; }
-.stage-caption { top: 570px; }
-.galaxy-copy { top: 580px; }
+.definition-card p { margin: 8px 0 0; font-size: 22px; line-height: 1.7; color: var(--foreground); }
+.lifecycle-scene .definition-card { top: 316px; }
+.galaxy-scene .definition-card { top: 326px; }
+.stage-caption { top: 540px; width: 580px; }
+.galaxy-copy { top: 550px; width: 580px; }
+.origin-caption { top: 210px; width: 590px; }
+.expansion-explanation { top: 215px; width: 540px; right: 72px; }
+.remnant-copy { top: 70px; width: 600px; }
+.milky-copy { top: 200px; width: 580px; }
+.milky-copy .perspective-control { margin-top: 22px; }
+.milky-copy .milky-facts { margin-top: 18px; }
+.parts-list { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 10px; }
+.parts-list li { padding-right: 14px; border-right: 2px solid var(--primary); font-size: 21px; line-height: 1.6; color: var(--muted-foreground); }
+.parts-list b { color: var(--cosmic-white); font-weight: 600; }
+.hubble-definition { position: absolute; z-index: 5; top: 196px; right: 68px; left: 68px; padding: 16px 28px; border: 1px solid var(--border); border-right: 4px solid var(--primary); border-radius: 18px; background: color-mix(in oklab, var(--card) 82%, transparent); }
+.hubble-definition .slide-kicker { font-size: 15px; }
+.hubble-definition .definition-text { margin-top: 6px; font-size: 23px; line-height: 1.7; }
+.hubble-layout { inset: 380px 68px 34px; }
+.hubble-graph { height: 290px; }
 
 .slide-transition { animation-duration: 1.3s; }
 .origin-caption, .stage-caption, .remnant-copy, .galaxy-copy { animation-duration: 1.1s; }

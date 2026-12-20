@@ -4,12 +4,12 @@ import spiralAsset from "../../assets/spiral-galaxy.webp.asset.json";
 import type { SceneProps } from "./types";
 
 const stages = [
-  { time: "قبل 13.8 مليار سنة", title: "البداية", subtitle: "حالة شديدة الكثافة والحرارة", english: "The Big Bang" },
-  { time: "أجزاء من الثانية", title: "الانفجار العظيم", subtitle: "تمدد سريع للفضاء", english: "Rapid Expansion" },
-  { time: "الدقائق الأولى", title: "المادة الأولية", subtitle: "تتشكل الجسيمات والنوى الخفيفة", english: "First Matter" },
-  { time: "380 ألف سنة", title: "إشعاع الخلفية", subtitle: "يصبح الكون شفافًا للضوء", english: "Cosmic Microwave Background" },
-  { time: "مئات الملايين من السنين", title: "النجوم الأولى", subtitle: "تجمعت المادة بفعل الجاذبية", english: "First Stars" },
-  { time: "اليوم", title: "المجرات والعناقيد", subtitle: "شبكة كونية واسعة ما زالت تتمدد", english: "The Cosmic Web" },
+  { time: "قبل 13.8 مليار سنة", title: "البداية", subtitle: "حالة شديدة الكثافة والحرارة", english: "The Big Bang", definition: "نظرية الانفجار العظيم: بدأ الكون قبل نحو 13.8 مليار سنة من حالة شديدة الكثافة والحرارة، ثم أخذ الفضاء نفسه يتمدد ويبرد. وهو ليس انفجارًا داخل مكان، بل تمدد للمكان والزمان معًا." },
+  { time: "أجزاء من الثانية", title: "الانفجار العظيم", subtitle: "تمدد سريع للفضاء", english: "Rapid Expansion", definition: "التضخم الكوني فرضية علمية تقول إن الفضاء تضخم بسرعة هائلة في جزء ضئيل جدًا من الثانية الأولى، وهذا يفسر تجانس الكون واتساعه الكبير." },
+  { time: "الدقائق الأولى", title: "المادة الأولية", subtitle: "تتشكل الجسيمات والنوى الخفيفة", english: "First Matter", definition: "في الدقائق الأولى برد الكون بما يكفي لتتحد البروتونات والنيوترونات وتتكون نوى خفيفة، أغلبها هيدروجين وهيليوم، وتسمى هذه العملية التخليق النووي البدائي." },
+  { time: "380 ألف سنة", title: "إشعاع الخلفية", subtitle: "يصبح الكون شفافًا للضوء", english: "Cosmic Microwave Background", definition: "بعد نحو 380 ألف سنة اتحدت الإلكترونات مع النوى لتكوّن ذرات متعادلة، فصار الكون شفافًا للضوء. ذلك الضوء القديم ما زال يصلنا اليوم ويسمى إشعاع الخلفية الكونية الميكروي." },
+  { time: "مئات الملايين من السنين", title: "النجوم الأولى", subtitle: "تجمعت المادة بفعل الجاذبية", english: "First Stars", definition: "انهارت سحب الغاز تحت تأثير الجاذبية فتشكلت أولى النجوم، فأضاءت الكون وبدأت تصنع عناصر أثقل من الهيدروجين والهيليوم عبر الاندماج النووي." },
+  { time: "اليوم", title: "المجرات والعناقيد", subtitle: "شبكة كونية واسعة ما زالت تتمدد", english: "The Cosmic Web", definition: "تجمعت النجوم والغاز والمادة المظلمة في مجرات، وتجمعت المجرات في عناقيد، فتكونت شبكة كونية من خيوط وفراغات واسعة ما زالت تتمدد حتى اليوم." },
 ];
 
 const particles = Array.from({ length: 42 }, (_, index) => {
@@ -86,6 +86,7 @@ export function OriginScene({ playing, resetKey, showLabels }: SceneProps) {
           <span className="slide-kicker">{current.time}</span>
           <h3 className="slide-subtitle">{current.title}</h3>
           <p className="slide-body">{current.subtitle}</p>
+          <p className="slide-body definition-text">{current.definition}</p>
           <span className="slide-caption english-label">{current.english}</span>
         </div>
       )}

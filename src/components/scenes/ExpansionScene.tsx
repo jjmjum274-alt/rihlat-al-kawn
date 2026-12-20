@@ -11,7 +11,7 @@ const galaxies = [
   { x: 150, y: 500, size: 120, image: irregularAsset.url, name: "مجرة غير منتظمة" },
   { x: 850, y: 510, size: 150, image: spiralAsset.url, name: "مجرة حلزونية" },
   { x: 520, y: 90, size: 95, image: ellipticalAsset.url, name: "مجرة بعيدة" },
-  { x: 520, y: 590, size: 110, image: irregularAsset.url, name: "مجرة بعيدة" },
+  { x: 520, y: 540, size: 110, image: irregularAsset.url, name: "مجرة بعيدة" },
 ];
 
 export function ExpansionScene({ playing, resetKey, showLabels }: SceneProps) {
@@ -75,6 +75,7 @@ export function ExpansionScene({ playing, resetKey, showLabels }: SceneProps) {
         <span className="slide-kicker">الفكرة الأساسية</span>
         <h3 className="slide-subtitle">الفضاء نفسه يتمدد</h3>
         <p className="slide-body">ليست المجرات مقذوفات في فراغ ثابت؛ بل تزداد المسافات بينها مع اتساع نسيج الفضاء.</p>
+        <p className="slide-body definition-text">التعريف العلمي: تمدد الكون هو ازدياد المسافات بين المجرات البعيدة مع الزمن. ويُستدل عليه بانزياح ضوء المجرات نحو الأحمر (Redshift)، أي أن أطوال موجاته تزداد كلما ابتعد مصدره.</p>
         <label className="speed-control slide-chrome">سرعة المحاكاة <b dir="ltr">×{speed}</b><input aria-label="سرعة التمدد" type="range" min="0.25" max="2" step="0.25" value={speed} onChange={(event) => setSpeed(Number(event.target.value))} /></label>
         <div className="expansion-progress"><div ref={progressRef} /></div>
       </div>

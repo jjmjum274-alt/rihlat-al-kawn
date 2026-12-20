@@ -21,6 +21,7 @@ export function HubbleScene({ showLabels }: SceneProps) {
         <p className="slide-kicker">03 — المسافة والسرعة</p>
         <h2 className="slide-title">قانون هابل</h2>
       </div>
+      <div className="hubble-definition"><span className="slide-kicker">التعريف العلمي</span><p className="definition-text">قانون هابل: تبتعد المجرات البعيدة عنا بسرعة تتناسب طرديًا مع بعدها (v = H₀ × d)، وثابت هابل H₀ نحو 70 كم/ث لكل ميغا فرسخ فلكي، وهو دليل على تمدد الكون. والميغا فرسخ (Mpc) وحدة طول تساوي نحو 3.26 مليون سنة ضوئية.</p></div>
       <div className="hubble-layout">
         <div className="hubble-space">
           <div className="observer-marker"><span /> نحن هنا</div>
