@@ -29,6 +29,7 @@ export function RemnantsScene({ playing, resetKey, showLabels }: SceneProps) {
           <div className="remnant-jet jet-a" />
           <div className="remnant-jet jet-b" />
         </div>
+        <div className="definition-card"><span className="slide-kicker">ما هي بقايا النجم؟</span><p>هي ما يتبقى من النجم بعد نفاد وقوده النووي: قزم أبيض أو نجم نيوتروني أو ثقب أسود، مع غلاف غازي يتناثر في الفضاء.</p></div>
         {showLabels && <div className="remnant-copy"><span className="slide-kicker">{current.english}</span><h3 className="slide-subtitle">{current.title}</h3><p className="slide-body">{current.fact}</p><span className="data-chip slide-chrome">{current.detail}</span></div>}
       </div>
       <div className="remnant-selector" aria-label="اختر نوع بقايا النجم">

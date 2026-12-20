@@ -24,7 +24,7 @@ export function MilkyWayScene({ playing, resetKey, showLabels }: SceneProps) {
       <div className="milky-copy">
         <span className="slide-kicker">مجرة حلزونية ضخمة</span>
         <h3 className="slide-subtitle">بيتنا في الكون</h3>
-        <p className="slide-body">تجمع درب التبانة مئات المليارات من النجوم، وتقع شمسنا داخل قرصها على بعد نحو 26 ألف سنة ضوئية من المركز.</p>
+        <p className="slide-body">درب التبانة هي المجرة التي يقع فيها نظامنا الشمسي، وتضم مئات المليارات من النجوم. تقع شمسنا داخل قرصها على بعد نحو 26 ألف سنة ضوئية من المركز.</p>
         <div className="perspective-control"><button className={view === "top" ? "is-active" : ""} onClick={() => setView("top")}>من الأعلى</button><button className={view === "side" ? "is-active" : ""} onClick={() => setView("side")}>من الجانب</button></div>
         <div className="milky-facts"><div><strong>100,000</strong><span>سنة ضوئية لقطر المجرة تقريبًا</span></div><div><strong>26,000</strong><span>سنة ضوئية بين الشمس والمركز</span></div></div>
       </div>

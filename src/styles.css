@@ -424,3 +424,30 @@ button:disabled { opacity: .28; cursor: not-allowed; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* ===== بطاقات التعريف + إبطاء الحركة (أضِف هذا في آخر الملف) ===== */
+.definition-card { position: absolute; z-index: 5; right: 72px; width: 570px; padding: 22px 28px; border: 1px solid var(--border); border-right: 4px solid var(--primary); border-radius: 18px; background: color-mix(in oklab, var(--card) 82%, transparent); }
+.definition-card .slide-kicker { display: block; }
+.definition-card p { margin: 10px 0 0; font-size: 24px; line-height: 1.7; color: var(--foreground); }
+.lifecycle-scene .definition-card { top: 320px; }
+.galaxy-scene .definition-card { top: 330px; }
+.remnant-display .definition-card { right: 0; top: 530px; width: 600px; }
+.stage-caption { top: 570px; }
+.galaxy-copy { top: 580px; }
+
+.slide-transition { animation-duration: 1.3s; }
+.origin-caption, .stage-caption, .remnant-copy, .galaxy-copy { animation-duration: 1.1s; }
+.bang-core, .bang-aura { transition-duration: 2.4s; }
+.origin-rings, .origin-particles, .origin-stars, .origin-galaxies, .origin-nebula { transition-duration: 2s; }
+.origin-stage-1 .bang-aura { animation-duration: 4.5s; }
+.star-model { animation-duration: 1.8s; }
+.star-surface { transition-duration: 2.2s; }
+.star-corona { animation-duration: 6s; }
+.stellar-nebula { transition-duration: 2s; }
+.stage-supernova .star-surface { animation-duration: 3.4s; }
+.stage-supernova .supernova-shell { animation-duration: 5s; }
+.stage-neutron .pulsar-beam, .remnant-neutron .remnant-jet { animation-duration: 9s; }
+.stage-black-hole .accretion-disk, .remnant-black-hole .remnant-ring { animation-duration: 9s; }
+.remnant-model { animation-duration: 1.5s; }
+.remnant-planetary .remnant-ring { animation-duration: 7s; }
+.milky-disk { transition-duration: 2.2s; }

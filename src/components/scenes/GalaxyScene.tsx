@@ -19,7 +19,7 @@ function GalaxyPlane({ image, playing, onReady }: { image: string; playing: bool
   const texture = useLoader(TextureLoader, image);
   texture.colorSpace = SRGBColorSpace;
   useFrame((_, delta) => {
-    if (playing && mesh.current) mesh.current.rotation.z += Math.min(delta, 0.05) * 0.035;
+    if (playing && mesh.current) mesh.current.rotation.z += Math.min(delta, 0.05) * 0.02;
     if (!reportedReady.current) {
       reportedReady.current = true;
       onReady();
@@ -50,6 +50,7 @@ export function GalaxyScene({ playing, resetKey, showLabels }: SceneProps) {
         {!ready && <div className="viewer-loading slide-body">جارٍ تجهيز المجرة…</div>}
         <div className="viewer-hint slide-chrome">اسحب للتدوير • عجلة الفأرة للتقريب</div>
       </div>
+      <div className="definition-card"><span className="slide-kicker">ما هي المجرة؟</span><p>المجرة تجمع هائل من النجوم والغاز والغبار والمادة المظلمة، تربطها معًا الجاذبية. ويضم الكون عددًا هائلًا من المجرات.</p></div>
       {showLabels && <div className="galaxy-copy" key={current.id}><span className="slide-kicker">{current.english}</span><h3 className="slide-subtitle">{current.title}</h3><p className="slide-body">{current.fact}</p></div>}
       <div className="galaxy-selector" aria-label="اختيار نوع المجرة">
         {galaxyTypes.map((type, index) => <button key={type.id} className={selected === index ? "is-active" : ""} onClick={() => { setSelected(index); setReady(false); }}><img src={type.image} alt="" /><span className="slide-chrome">{type.title}</span></button>)}

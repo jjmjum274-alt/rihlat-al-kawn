@@ -31,7 +31,7 @@ export function ExpansionScene({ playing, resetKey, showLabels }: SceneProps) {
     const render = (now: number) => {
       const delta = Math.min((now - previous) / 1000, 0.05);
       previous = now;
-      if (playing) expansion.current = (expansion.current + delta * speed * 4) % 100;
+      if (playing) expansion.current = (expansion.current + delta * speed * 1.5) % 100;
       galaxies.forEach((galaxy, index) => {
         const x = 500 + expansionPosition(galaxy.x - 500, expansion.current);
         const y = 340 + expansionPosition(galaxy.y - 340, expansion.current);
@@ -75,7 +75,7 @@ export function ExpansionScene({ playing, resetKey, showLabels }: SceneProps) {
         <span className="slide-kicker">الفكرة الأساسية</span>
         <h3 className="slide-subtitle">الفضاء نفسه يتمدد</h3>
         <p className="slide-body">ليست المجرات مقذوفات في فراغ ثابت؛ بل تزداد المسافات بينها مع اتساع نسيج الفضاء.</p>
-        <label className="speed-control slide-chrome">سرعة المحاكاة <b dir="ltr">×{speed}</b><input aria-label="سرعة التمدد" type="range" min="0.5" max="3" step="0.5" value={speed} onChange={(event) => setSpeed(Number(event.target.value))} /></label>
+        <label className="speed-control slide-chrome">سرعة المحاكاة <b dir="ltr">×{speed}</b><input aria-label="سرعة التمدد" type="range" min="0.25" max="2" step="0.25" value={speed} onChange={(event) => setSpeed(Number(event.target.value))} /></label>
         <div className="expansion-progress"><div ref={progressRef} /></div>
       </div>
     </div>

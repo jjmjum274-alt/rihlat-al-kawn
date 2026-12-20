@@ -30,7 +30,7 @@ export function OriginScene({ playing, resetKey, showLabels }: SceneProps) {
     if (!playing) return;
     const timer = window.setInterval(() => {
       setStage((current) => (current >= stages.length - 1 ? 0 : current + 1));
-    }, 3200);
+    }, 8000);
     return () => window.clearInterval(timer);
   }, [playing]);
 

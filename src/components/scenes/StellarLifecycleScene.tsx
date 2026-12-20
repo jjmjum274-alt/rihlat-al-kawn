@@ -34,7 +34,7 @@ export function StellarLifecycleScene({ playing, resetKey, showLabels }: ScenePr
   useEffect(() => setStage(0), [resetKey, path]);
   useEffect(() => {
     if (!playing) return;
-    const timer = window.setInterval(() => setStage((value) => (value + 1) % stages.length), 3400);
+    const timer = window.setInterval(() => setStage((value) => (value + 1) % stages.length), 8000);
     return () => window.clearInterval(timer);
   }, [playing, stages.length]);
 
@@ -61,6 +61,7 @@ export function StellarLifecycleScene({ playing, resetKey, showLabels }: ScenePr
         </div>
         <div className="light-rays" />
       </div>
+      <div className="definition-card"><span className="slide-kicker">ما هو النجم؟</span><p>النجم كرة ضخمة من الغاز الساخن المتوهج، أغلبه هيدروجين وهيليوم، تتماسك بفعل جاذبيتها وتنتج الضوء والحرارة من الاندماج النووي في مركزها.</p></div>
       {showLabels && (
         <div className="stage-caption" key={current.title}>
           <span className="slide-kicker">{current.english}</span>
